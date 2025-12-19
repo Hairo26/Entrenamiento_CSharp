@@ -12,3 +12,4 @@
 /home/lenovo/Escritorio/Entrenamiento_CSharp/HolaMundo/obj/Debug/net8.0/HolaMundo.pdb
 /home/lenovo/Escritorio/Entrenamiento_CSharp/HolaMundo/obj/Debug/net8.0/HolaMundo.genruntimeconfig.cache
 /home/lenovo/Escritorio/Entrenamiento_CSharp/HolaMundo/obj/Debug/net8.0/ref/HolaMundo.dll
+/home/lenovo/Escritorio/Entrenamiento_CSharp/HolaMundo/obj/Debug/net8.0/HolaMundo.sourcelink.json
